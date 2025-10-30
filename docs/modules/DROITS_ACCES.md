@@ -1,0 +1,2 @@
+- Lecture : operator, admin
+- Création/Import : admin

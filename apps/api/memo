@@ -1,0 +1,7 @@
+run serve 
+.venv/bin/python -m uvicorn app.main:app --reload
+
+
+Démo users (API)
+
+Admin : demo@conformeo.fr / demo123
